@@ -90,6 +90,14 @@ Stardew Valley · RPGs · One Piece · Rock · Livros · Misticismo
 
 **Nami e Lilith**, minhas companheiras de aventuras. **Nikita**, minha eterna estrelinha e guardiã celestial. ♡
 
+![Ornamento pixelado](assets/decoracoes/contatos.svg)
+
+## ✦ Portal de Contato
+
+Aberta a conexões profissionais, oportunidades em tecnologia e novas aventuras no desenvolvimento de software.
+
+[![LinkedIn — Conexões profissionais](assets/contatos/linkedin.svg)](https://www.linkedin.com/in/tainaramotizuki/) [![E-mail — Enviar mensagem](assets/contatos/email.svg)](mailto:tainaramotizuki@hotmail.com)
+
 ---
 
 *Toda grande aventura começa com uma única linha de código.*
