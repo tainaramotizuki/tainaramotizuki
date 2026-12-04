@@ -6,7 +6,7 @@
 
 Engenharia de Software · Jornada Full Stack · C# e .NET
 
----
+![Ornamento pixelado](assets/decoracoes/aventureira.svg)
 
 ## ☾ Conheça a Aventureira
 
@@ -14,7 +14,7 @@ Sou formada em Análise e Desenvolvimento de Sistemas e Gestão Empresarial, com
 
 Atualmente, direciono minha carreira para Engenharia de Software e Desenvolvimento Full Stack, com foco em C# e .NET.
 
----
+![Ornamento pixelado](assets/decoracoes/inventario.svg)
 
 ## ✦ Inventário de Habilidades
 
@@ -30,15 +30,19 @@ Atualmente, direciono minha carreira para Engenharia de Software e Desenvolvimen
 
 ### Tecnologias praticadas em projetos
 
-`C#` · `ASP.NET Core` · `.NET 10` · `HTML` · `CSS` · `JavaScript`
+| Backend | Frontend |
+| --- | --- |
+| `C#` · `ASP.NET Core` · `.NET 10` | `HTML` · `CSS` · `JavaScript` |
 
----
+![Ornamento pixelado](assets/decoracoes/jardim.svg)
 
 ## 🌱 Jardim do Conhecimento
 
+![Quatro plantas mágicas em vasos](assets/decoracoes/plantas.svg)
+
 Estudando desenvolvimento backend, frontend e integração Full Stack por meio de projetos com dificuldade e autonomia progressivas.
 
----
+![Ornamento pixelado](assets/decoracoes/missoes.svg)
 
 ## 📜 Diário de Missões
 
@@ -54,7 +58,7 @@ Aplicação com frontend integrado a uma API REST.
 
 [Explorar repositório da calculadora](https://github.com/tainaramotizuki/calculadora-fullstack)
 
----
+![Ornamento pixelado](assets/decoracoes/interesses.svg)
 
 ## ☾ Além do Teclado
 
