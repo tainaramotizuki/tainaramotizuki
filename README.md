@@ -70,6 +70,12 @@ Aplicação com frontend integrado a uma API REST.
 
 Dados do GitHub atualizados diariamente. As estrelas correspondem aos repositórios públicos de minha propriedade.
 
+## ✦ Trilha Encantada de Contribuições
+
+![Calendário de contribuições do GitHub](assets/contribuicoes/trilha.svg)
+
+Cada cristal representa um dia de atividade no GitHub. Lilith percorre a trilha mágica.
+
 ![Ornamento pixelado](assets/decoracoes/interesses.svg)
 
 ## ☾ Além do Teclado
