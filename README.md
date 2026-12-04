@@ -68,7 +68,15 @@ Aplicação com frontend integrado a uma API REST.
 
 ## ☾ Além do Teclado
 
-Stardew Valley · RPGs · One Piece · Rock · Livros · Misticismo · Nami e Lilith
+Stardew Valley · RPGs · One Piece · Rock · Livros · Misticismo
+
+## ✦ Companheiras de Jornada
+
+<p align="center">
+  <img src="assets/companheiras/nami-lilith-nikita.gif" width="360" alt="Nami, Nikita com asinhas e Lilith juntas em um refúgio mágico pixelado">
+</p>
+
+**Nami e Lilith**, minhas companheiras de aventuras. **Nikita**, minha eterna estrelinha e guardiã celestial. ♡
 
 ---
 
