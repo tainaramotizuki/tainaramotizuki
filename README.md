@@ -20,6 +20,8 @@ Atualmente, direciono minha carreira para Engenharia de Software e Desenvolvimen
 
 ### Experiência profissional
 
+![Inventário: SQL, PL/SQL, API REST, Postman e Jira](assets/inventario/ferramentas.svg)
+
 - SQL e PL/SQL
 - APIs REST, Postman e Jira
 - Levantamento de requisitos e documentação técnica e funcional
@@ -30,9 +32,11 @@ Atualmente, direciono minha carreira para Engenharia de Software e Desenvolvimen
 
 ### Tecnologias praticadas em projetos
 
-| Backend | Frontend |
-| --- | --- |
-| `C#` · `ASP.NET Core` · `.NET 10` | `HTML` · `CSS` · `JavaScript` |
+![Inventário: C#, ASP.NET Core, .NET 10, HTML, CSS e JavaScript](assets/inventario/desenvolvimento.svg)
+
+**Backend:** C#, ASP.NET Core e .NET 10.
+
+**Frontend:** HTML, CSS e JavaScript.
 
 ![Ornamento pixelado](assets/decoracoes/jardim.svg)
 
