@@ -52,6 +52,8 @@ Estudando desenvolvimento backend, frontend e integração Full Stack por meio d
 
 ### Missão 001 — O Primeiro Feitiço
 
+[![Pergaminho da missão concluída: Calculadora Full Stack](assets/missoes/missao-001.svg)](https://github.com/tainaramotizuki/calculadora-fullstack)
+
 **Calculadora Full Stack**
 
 **Status:** missão concluída ✓
