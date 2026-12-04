@@ -64,6 +64,12 @@ Aplicação com frontend integrado a uma API REST.
 
 [Explorar repositório da calculadora](https://github.com/tainaramotizuki/calculadora-fullstack)
 
+## ✦ Painel de Evolução
+
+![Estatísticas do GitHub: repositórios públicos, contribuições dos últimos 12 meses e estrelas recebidas](assets/evolucao/painel.svg)
+
+Dados do GitHub atualizados diariamente. As estrelas correspondem aos repositórios públicos de minha propriedade.
+
 ![Ornamento pixelado](assets/decoracoes/interesses.svg)
 
 ## ☾ Além do Teclado
