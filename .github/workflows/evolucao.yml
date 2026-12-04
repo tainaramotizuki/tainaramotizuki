@@ -1,24 +1,36 @@
 name: Atualizar painel de evolução
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '23 9 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/evolucao.yml'
+
 permissions:
   contents: write
+
 concurrency:
   group: painel-evolucao
   cancel-in-progress: false
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - name: Consultar dados e gerar painel
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/atualizar_painel.py
           python3 scripts/atualizar_trilha.py
+
       - name: Publicar painel
         run: |
           git config user.name 'github-actions[bot]'
