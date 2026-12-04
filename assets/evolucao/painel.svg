@@ -5,15 +5,15 @@
 <text x="360" y="38" font-size="21" fill="#F0D9AE">PAINEL DE EVOLUÇÃO</text>
 <rect x="24" y="60" width="220" height="140" fill="#30243D" stroke="#7955B5" stroke-width="2"/>
 <path d="M134 72l10 13-10 13-10-13Z" fill="#79D9B3"/>
-<text x="134" y="140" font-size="35" fill="#79D9B3">—</text>
+<text x="134" y="140" font-size="35" fill="#79D9B3">8</text>
 <text x="134" y="174" font-size="14" fill="#F0D9AE">Repositórios públicos</text>
 <rect x="250" y="60" width="220" height="140" fill="#30243D" stroke="#7955B5" stroke-width="2"/>
 <path d="M360 72l10 13-10 13-10-13Z" fill="#79D9B3"/>
-<text x="360" y="140" font-size="35" fill="#79D9B3">—</text>
+<text x="360" y="140" font-size="35" fill="#79D9B3">33</text>
 <text x="360" y="174" font-size="14" fill="#F0D9AE">Contribuições em 12 meses</text>
 <rect x="476" y="60" width="220" height="140" fill="#30243D" stroke="#7955B5" stroke-width="2"/>
 <path d="M586 72l10 13-10 13-10-13Z" fill="#79D9B3"/>
-<text x="586" y="140" font-size="35" fill="#79D9B3">—</text>
+<text x="586" y="140" font-size="35" fill="#79D9B3">0</text>
 <text x="586" y="174" font-size="14" fill="#F0D9AE">Estrelas recebidas</text>
-<text x="360" y="225" font-size="12" fill="#C7B5EF">Aguardando primeira atualização automática</text>
+<text x="360" y="225" font-size="12" fill="#C7B5EF">Atualizado em 04/12/2026 · UTC</text>
 </g></svg>
