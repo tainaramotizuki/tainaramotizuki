@@ -1,4 +1,4 @@
-![Bruxa desenvolvedora programando em seu refúgio noturno, acompanhada de duas gatinhas](assets/banner/sanctuary.png)
+![Bruxa desenvolvedora programando em seu refúgio noturno, acompanhada de duas gatinhas](assets/banner/sanctuary.gif)
 
 # ✦ Tainara Motizuki ✦
 
