@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 400 110" role="img" aria-label="Missão 001 concluída, O Primeiro Feitiço">
+<path d="M12 4H388V10H396V100H388V106H12V100H4V10H12Z" fill="#171321" stroke="#7955B5" stroke-width="3"/>
+<path d="M16 12H384V18H388V92H384V98H16V92H12V18H16Z" fill="#F0D9AE" stroke="#B58A68" stroke-width="2"/>
+<path d="M20 20H380V90H20Z" fill="none" stroke="#C9A779" stroke-dasharray="3 3"/>
+<g shape-rendering="crispEdges" transform="translate(34 24)">
+<path d="M8 0H48V4H52V60H48V64H4V60H0V8H4V4H8Z" fill="#30243D"/>
+<path d="M8 4H44V8H48V56H44V60H4V12H8Z" fill="#7955B5"/>
+<path d="M8 8H44V24H8Z" fill="#171321"/><path d="M12 12H40V20H12Z" fill="#79D9B3"/><path d="M30 14H36V18H30Z" fill="#30243D"/>
+<rect x="8" y="30" width="8" height="7" fill="#C7B5EF"/><rect x="8" y="35" width="8" height="2" fill="#49365E"/><rect x="20" y="30" width="8" height="7" fill="#C7B5EF"/><rect x="20" y="35" width="8" height="2" fill="#49365E"/><rect x="32" y="30" width="8" height="7" fill="#C7B5EF"/><rect x="32" y="35" width="8" height="2" fill="#49365E"/><rect x="8" y="40" width="8" height="7" fill="#C7B5EF"/><rect x="8" y="45" width="8" height="2" fill="#49365E"/><rect x="20" y="40" width="8" height="7" fill="#C7B5EF"/><rect x="20" y="45" width="8" height="2" fill="#49365E"/><rect x="32" y="40" width="8" height="7" fill="#C7B5EF"/><rect x="32" y="45" width="8" height="2" fill="#49365E"/><rect x="8" y="50" width="8" height="7" fill="#C7B5EF"/><rect x="8" y="55" width="8" height="2" fill="#49365E"/><rect x="20" y="50" width="8" height="7" fill="#C7B5EF"/><rect x="20" y="55" width="8" height="2" fill="#49365E"/><rect x="32" y="50" width="8" height="7" fill="#A8C69F"/><rect x="32" y="55" width="8" height="2" fill="#49365E"/></g><g fill="#7955B5"><path d="M25 22h3v5h5v3h-5v5h-3v-5h-5v-3h5Z"/><path d="M93 70h3v4h4v3h-4v4h-3v-4h-4v-3h4Z"/></g>
+<rect x="112" y="23" width="148" height="16" rx="2" fill="#355D50"/><text x="186" y="34" text-anchor="middle" font-family="monospace" font-size="9" font-weight="bold" fill="#F0D9AE">MISSÃO 001 · CONCLUÍDA</text>
+<text x="112" y="58" font-family="Georgia,serif" font-size="19" font-weight="bold" fill="#30243D">O Primeiro Feitiço</text><text x="112" y="76" font-family="sans-serif" font-size="12" fill="#65483F">Calculadora Full Stack</text>
+<path d="M352 12H376V51L364 43L352 51Z" fill="#355D50" stroke="#7955B5" stroke-width="2"/><path d="M357 27L362 32L371 22" fill="none" stroke="#A8C69F" stroke-width="3"/>
+</svg>
