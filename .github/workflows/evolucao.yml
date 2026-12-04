@@ -16,12 +16,14 @@ jobs:
       - name: Consultar dados e gerar painel
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/atualizar_painel.py
+        run: |
+          python3 scripts/atualizar_painel.py
+          python3 scripts/atualizar_trilha.py
       - name: Publicar painel
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/evolucao/painel.svg
+          git add assets/evolucao/painel.svg assets/contribuicoes/trilha.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Atualizar painel de evolução'
             git push
